@@ -22,4 +22,4 @@ Welcome to the yachosan-api wiki!
 
 簡易クライアント
 
-http://jsfiddle.net/fLLxyL1e/
+http://fiddle.jshell.net/fLLxyL1e/show/
