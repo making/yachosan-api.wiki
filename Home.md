@@ -18,3 +18,8 @@ Welcome to the yachosan-api wiki!
 ### 参加表明
 
     $ curl -X POST -v  http://yachosan-api.herokuapp.com/api/v1/schedules/02a5bdbd-7441-448a-b9fd-97f58562563a/participants -H 'Content-Type: application/json' -d '{"nickname": "kjstylepp", "comment": "AngularJSでWebかスマホUIつくるでー", "replies":{"2014-10-04": "NG", "2014-10-05": "NG", "2014-10-11": "NG", "2014-10-12": "OK", "2014-10-13": "NG", "2014-10-18": "MAYBE", "2014-10-19": "NG", "2014-10-25": "NG", "2014-10-26": "NG", "2014-11-01": "NG", "2014-11-02": "OK", "2014-11-03": "OK", "2014-11-08": "OK", "2014-11-09": "OK"}}'
+
+
+簡易クライアント
+
+http://jsfiddle.net/fLLxyL1e/
