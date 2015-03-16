@@ -13,19 +13,50 @@ Schedulesリソースは調整対象の予定の集合を現します。
 POST Schedules (スケジュール作成)
 --------------------------------------------------------------------------------
 
-入力: 
+入力: JSON
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 スキーマ
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 例
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 
-出力: 
+.. code-block:: jsp
+
+    $ curl -X POST -v http://yachosan-api.herokuapp.com/api/v1/schedules -H 'Content-Type: application/json' -d '{"scheduleName": "test", "scheduleDescription": "This ia a test", "proposedDates
+    ":["2015-03-16", "2015-03-17", "2015-03-16"]}'
+    > POST http://yachosan-api.herokuapp.com/api/v1/schedules HTTP/1.1
+    > User-Agent: curl/7.30.0
+    > Host: yachosan-api.herokuapp.com
+    > Accept: */*
+    > Content-Type: application/json
+    > Content-Length: 125
+    >
+
+出力: JSON
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 スキーマ
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 例
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+.. code-block:: console
+
+    < HTTP/1.1 201 Created
+    < Date: Mon, 16 Mar 2015 01:00:05 GMT
+    < Server: Jetty(8.1.15.v20140411)
+    < Location: http://yachosan-api.herokuapp.com/api/v1/schedules/57af961a-3f6b-499d-82ec-0ca8c1e867d5
+    < Content-Type: application/json;charset=UTF-8
+    < Transfer-Encoding: chunked
+    < X-Application-Context: application:heroku:20212
+    < Access-Control-Max-Age: 3600
+    < Access-Control-Allow-Origin: *
+    < Access-Control-Allow-Headers: x-requested-with, accept, content-type
+    < Access-Control-Allow-Methods: POST, GET, OPTIONS, PUT, DELETE
+    <
+    {"scheduleId":"57af961a-3f6b-499d-82ec-0ca8c1e867d5","scheduleName":"test","scheduleDescription":"This ia a test","proposedDates":["2015-03-16","2015-03-17","2015-03-16"],"participants":null,"created
+    :"2015-03-16T10:00:05.178"}
+
+
 
 GET Schedules (スケジュール一覧の取得)
 --------------------------------------------------------------------------------
